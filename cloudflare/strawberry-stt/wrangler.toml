@@ -1,0 +1,9 @@
+name = "strawberry-stt"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+# Secret (not in this file): STT_SECRET, set with `npx wrangler secret put STT_SECRET`.

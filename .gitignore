@@ -1,0 +1,41 @@
+# secrets and per-install files
+clock/config.json
+clock/deploy.conf
+clock/.deploy_host
+clock/.deploy_known_hosts
+.env
+.dev.vars
+
+# models are downloaded or trained, never committed (see docs/WAKEWORD.md)
+clock/models/*.onnx
+clock/models/*.npz
+clock/models/*.tflite
+
+# recordings and logs
+*.wav
+*.ogg
+*.raw
+asks/
+wake_dump/
+wake_rec/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# cloudflare
+node_modules/
+.wrangler/
+
+# android
+android/build/
+android/app/build/
+android/.gradle/
+android/.kotlin/
+android/local.properties
+*.jks
+*.keystore
+
+# os
+.DS_Store

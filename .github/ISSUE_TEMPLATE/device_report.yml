@@ -1,0 +1,38 @@
+name: Device report
+description: Tell us how installing on your clock went, good or bad.
+labels: ["device-report"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model number
+      description: From the label under the clock, for example CD-24501F.
+    validations:
+      required: true
+  - type: input
+    id: stock
+    attributes:
+      label: Stock software version before flashing
+      description: If you know it.
+  - type: input
+    id: host
+    attributes:
+      label: Computer used for flashing
+      description: OS and version.
+  - type: checkboxes
+    id: steps
+    attributes:
+      label: Which steps worked
+      options:
+        - label: BROM mode and full backup with mtkclient
+        - label: Bootloader and verified boot unlock
+        - label: Alpine boots from slot B
+        - label: Wi-Fi and ssh
+        - label: Audio out and microphones
+        - label: Touch screen and light sensor
+        - label: Strawberry app runs (assistant, ui, brightness)
+  - type: textarea
+    id: notes
+    attributes:
+      label: What differed from docs/INSTALL.md
+      description: Missing packages, different partitions, commands that needed changing. Scrub serial numbers and addresses.

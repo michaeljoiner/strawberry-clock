@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest something the clock should do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve
+      description: Who uses it (child, parent, developer) and when.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Fit on the device
+      description: Anything you know about CPU, memory, latency, API cost or child safety for this idea.

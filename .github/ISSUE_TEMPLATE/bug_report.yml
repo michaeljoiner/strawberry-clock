@@ -1,0 +1,48 @@
+name: Bug report
+description: Something on the clock, the app or the scripts does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before pasting logs, remove IP addresses, your Wi-Fi name, API keys and anything a child said.
+        The assistant log contains transcripts.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: false
+  - type: dropdown
+    id: part
+    attributes:
+      label: Part
+      options:
+        - clock app (assistant, ui, brightness)
+        - wake word
+        - music, video or pictures
+        - deploy, supervisor or netwatch
+        - HTTP API
+        - Android app
+        - Cloudflare workers
+        - install or docs
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Commit hash, or the VERSION line from `clock/deploy.sh status`.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The last 50 lines of the relevant log and the output of `clock/deploy.sh status`, scrubbed.
+      render: text

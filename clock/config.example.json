@@ -1,0 +1,72 @@
+{
+  "_readme": "Copy to clock/config.json, fill in what you use, deploy with ./deploy.sh --config. Every key is optional and documented in docs/CONFIG.md. Empty secrets switch that provider off.",
+
+  "kid_name": "",
+  "kid_age": 4,
+  "assistant_name": "Strawberry",
+
+  "groq_api_key": "",
+  "openrouter_api_key": "",
+  "nvidia_api_key": "",
+  "stt_worker_url": "",
+  "stt_worker_key": "",
+  "llm_worker_url": "",
+  "draw_url": "",
+  "draw_secret": "",
+  "draw_daily_limit": 40,
+  "groq_json_mode": false,
+
+  "wake_words": ["strawberry", "straw berry", "stawberry", "strawbery"],
+  "require_wake_word": true,
+  "wake_model_enabled": true,
+  "sleep_wake_threshold": 0.95,
+  "wake_gate_min_rms": 0,
+  "wake_dump_dir": "",
+  "wake_rec_dir": "",
+
+  "followup_window_seconds": 6,
+  "question_start_wait_seconds": 7.0,
+  "question_pause_seconds": 1.6,
+  "max_record_seconds": 10.0,
+
+  "ref_aec_enabled": false,
+  "edge_voice": "en-US-AvaNeural",
+
+  "sleep_mode": "auto",
+  "sleep_start": "20:00",
+  "sleep_end": "07:00",
+  "sleep_idle_minutes": 10,
+  "sleep_after_bedtime_minutes": 45,
+
+  "playlists": {
+    "bedtime": "ytsearch5:calming bedtime lullaby songs for toddlers",
+    "lullaby": "ytsearch5:calming bedtime lullaby songs for toddlers",
+    "morning": "ytsearch1:happy good morning songs for kids",
+    "animals": "ytsearch1:fun animal songs for kids",
+    "kids": "ytsearch1:super simple songs for kids"
+  },
+
+  "location": {
+    "name": "",
+    "lat": null,
+    "lon": null
+  },
+
+  "video_max_minutes": 15,
+  "image_seconds": 25,
+
+  "api": {
+    "port": 8787
+  },
+
+  "brightness": {
+    "idle_dim_seconds": 45,
+    "idle_dark_seconds": 120,
+    "night_dark": true,
+    "min": 1,
+    "max": 255,
+    "awake_min_day": 150,
+    "awake_min_night": 40,
+    "dim_factor": 0.35
+  }
+}

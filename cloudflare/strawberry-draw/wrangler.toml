@@ -1,0 +1,9 @@
+name = "strawberry-draw"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+# Secret (not in this file): DRAW_SECRET, set with `npx wrangler secret put DRAW_SECRET`.

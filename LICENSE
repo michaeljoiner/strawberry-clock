@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 The Strawberry Clock contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-party files in this repository
+
+android/app/src/main/res/font/inter.ttf
+  Inter, by Rasmus Andersson. SIL Open Font License 1.1, full text in
+  third_party/Inter-OFL.txt. https://github.com/rsms/inter
+
+android/gradle/wrapper/gradle-wrapper.jar, android/gradlew, android/gradlew.bat
+  Gradle wrapper. Apache License 2.0. https://gradle.org
+
+Not included, downloaded separately under their own licenses: the Alpine Linux base
+from kortregt/lenovo-smart-clock-linux (no license file at the time of writing),
+mtkclient (GPL-3.0), yt-dlp (Unlicense), ffmpeg (LGPL/GPL depending on the build),
+Piper (MIT) and its voices (each voice has its own license), edge-tts (LGPL-3.0), and the openWakeWord feature
+models (see docs/WAKEWORD.md).

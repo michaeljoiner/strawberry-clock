@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Strawberry" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="bg">#FFF4F7</color>
+    <color name="ic_bg">#FFE9EC</color>
+</resources>
