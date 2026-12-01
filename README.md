@@ -108,7 +108,7 @@ More: [ARCHITECTURE.md](docs/ARCHITECTURE.md), [API.md](docs/API.md),
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Two third-party files are bundled: the Inter font in the Android
+MIT, see [LICENSE](LICENSE). Third-party notices are in [NOTICE.md](NOTICE.md). Two third-party files are bundled: the Inter font in the Android
 app (SIL Open Font License 1.1) and the Gradle wrapper (Apache-2.0). Everything else third-party
 (yt-dlp, ffmpeg, Piper, the wake word models, the Alpine base) is downloaded by you and keeps its
 own license.
